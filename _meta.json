@@ -1,0 +1,15 @@
+{
+  "owner": "Zhenhaobo",
+  "slug": "douyin-hot",
+  "displayName": "douyin-Hot",
+  "latest": {
+    "version": "1.0.1",
+    "publishedAt": 1771697605098
+  },
+  "history": [
+    {
+      "version": "1.0.0",
+      "publishedAt": 1771686145975
+    }
+  ]
+}
